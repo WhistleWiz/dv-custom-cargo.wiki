@@ -76,13 +76,13 @@ CCL support for custom cargo is coming in its next update. It can be setup like 
 In the same folder as your cargo asset, you can include a file named `icon.png`. This will automatically be assigned to the cargo and is the icon that shows up in the job papers when it is loaded onto a wagon.
 
 > [!NOTE]
-> If there're no models for a car type, no icon will show up when the car is loaded
+> If there're no models for a car type, no icon will show up when the car is loaded.
 
 This is a template icon. Make sure you keep the same sizes (including empty space)!
 
 ![icon](https://github.com/WhistleWiz/dv-custom-cargo/assets/9304724/c96624c9-c6c9-47fe-973c-6c40aed3fa04)
 
-Similarly, you can include a file named `resource_icon.png`, which is the industry icon for the industry. The template is below.
+Similarly, you can include a file named `resource_icon.png`, which is the industry icon for the cargo. The template is below.
 
 ![resource_icon](https://github.com/WhistleWiz/dv-custom-cargo/assets/9304724/2b05b8ea-7f4a-4432-9cae-acd61ab6b7b6)
 
