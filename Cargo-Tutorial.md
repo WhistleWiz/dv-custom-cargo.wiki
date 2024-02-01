@@ -12,7 +12,11 @@ Create a folder with the name of your cargo. Inside it, you can right click the 
 
 *An example cargo*
 
-Fields have a tooltip explaining what the meaning of each.
+> [!NOTE]
+> You can hover a field with your mouse to show a tooltip with what it does.
+
+> [!WARNING]
+> It is mandatory for the `Identifier` field to be unique. The mod **will refuse** to load any cargo that has the same ID as an existing one.
 
 ### Stations
 
@@ -45,7 +49,8 @@ Source and destination stations use the IDs, not the full names. You can also us
 
 Cargo groups are groups of cargo that can be loaded together. They will *always* include the cargo they belong to, even if you do not add it. If you don't want to load this cargo with any other, leave this empty,create a group with no entries, or create a group with this cargo as its only entry.
 
-You can use the identifiers of other custom cargo mods or vanilla cargo in the groups. If those cargos aren't available (for example, you don't have one of the mods), the group will ignore the missing cargo.
+> [!TIP]
+> You can use the identifiers of other custom cargo mods or vanilla cargo in the groups. If those cargos aren't available (for example, you don't have one of the mods), the group will ignore the missing cargo.
 
 ### Translations
 
@@ -53,7 +58,8 @@ Custom cargo supports translations in 2 ways:
 * Direct translation strings entered in the editor
 * Online CSV file
 
-CSV files use the [this template](https://github.com/derail-valley-modding/language-helper/blob/master/Data/translation_template.csv). Translations using these will update automatically as the file is updated.
+> [!IMPORTANT]
+> CSV files use [this template](https://github.com/derail-valley-modding/language-helper/blob/master/Data/translation_template.csv). Translations using these will update automatically as the file is updated.
 
 ## Assigning models
 
@@ -69,7 +75,8 @@ CCL support for custom cargo is coming in its next update. It can be setup like 
 
 In the same folder as your cargo asset, you can include a file named `icon.png`. This will automatically be assigned to the cargo and is the icon that shows up in the job papers when it is loaded onto a wagon.
 
-* If there're no models for a car type, no icon will show up when the car is loaded
+> [!NOTE]
+> If there're no models for a car type, no icon will show up when the car is loaded
 
 This is a template icon. Make sure you keep the same sizes (including empty space)!
 
@@ -83,7 +90,8 @@ Similarly, you can include a file named `resource_icon.png`, which is the indust
 
 Once you have finished your cargo, just click the `Export` button. It will automatically zip your cargo into a mod that can be drag-and-dropped into UMM, or manually extracted to the mods folder.
 
-* The mod will be validated before exporting. If it fails, the button will change colour and the reason will be printed in the console. You can click `Export` again and force the mod to be exported, but it might yield unexpected results ingame so please fix any warnings.
+> [!CAUTION]
+> The mod will be validated before exporting. If it fails, the button will change colour and the reason will be printed in the console. You can click `Export` again and force the mod to be exported, but it might yield unexpected results ingame so please fix any warnings.
 
 ### Can I make a pack with multiple cargos?
 
