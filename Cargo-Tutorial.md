@@ -115,3 +115,5 @@ Yes! Unfortunately the process is not yet automated, but you can include multipl
 ![image](https://github.com/WhistleWiz/dv-custom-cargo/assets/9304724/0d9091f1-8dec-4e87-8af9-3170ef7b494e)
 
 The mod's folder should have the `Info.json` file for the mod, and a folder for each cargo included. The cargo folders do not need the `Info.json`, and you can safely delete it.
+
+You also do not need to define the cargo groups on every cargo, just once.
