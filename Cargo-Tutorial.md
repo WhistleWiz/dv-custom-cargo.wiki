@@ -47,7 +47,9 @@ Source and destination stations use the IDs, not the full names. You can also us
 
 ### Cargo groups
 
-Cargo groups are groups of cargo that can be loaded together. They will *always* include the cargo they belong to, even if you do not add it. If you don't want to load this cargo with any other, leave this empty,create a group with no entries, or create a group with this cargo as its only entry.
+Cargo groups are groups of cargo that can be loaded together. The editor will enforce a group for a cargo to have itself.
+
+You do not need multiple groups for multiple combinations, a group with cargos A, B and C will create jobs in multiple ways: (A), (B), (C), (A B), (A C), (B C), and (A B C).
 
 > [!TIP]
 > You can use the identifiers of other custom cargo mods or vanilla cargo in the groups. If those cargos aren't available (for example, you don't have one of the mods), the group will ignore the missing cargo.
@@ -78,9 +80,22 @@ In the same folder as your cargo asset, you can include a file named `icon.png`.
 > [!NOTE]
 > If there're no models for a car type, no icon will show up when the car is loaded.
 
-This is a template icon. Make sure you keep the same sizes (including empty space)!
+This is a template icon. Make sure you keep the image's size, or it will be stretched. Avoid exceeding the horizontal bounds to keep cargo within car limits, but vertically you can go outside the boundaries.
 
-![icon](https://github.com/WhistleWiz/dv-custom-cargo/assets/9304724/c96624c9-c6c9-47fe-973c-6c40aed3fa04)
+![icon](https://github.com/WhistleWiz/dv-custom-cargo/assets/9304724/0ceb8b6e-72b4-4c3f-8c9b-012e6b6f8bab)
+
+<details>
+<summary>Examples</summary>
+
+Box loaded on top of a flatbed
+
+![example](https://github.com/WhistleWiz/dv-custom-cargo/assets/9304724/fc239175-fcf8-4206-985c-963a0fd6e4de)
+
+Pink container
+
+![icon](https://github.com/WhistleWiz/dv-custom-cargo/assets/9304724/76b84ad7-3555-4b2f-a6fe-a95bcdff166b)
+
+</details>
 
 Similarly, you can include a file named `resource_icon.png`, which is the industry icon for the cargo. The template is below.
 
