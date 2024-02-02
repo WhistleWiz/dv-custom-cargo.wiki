@@ -8,9 +8,11 @@ Import the package into a project and it will automatically be setup for cargo c
 
 Create a folder with the name of your cargo. Inside it, you can right click the Project view, and on the menu choose `Create > DVCustomCargo > Custom Cargo`. Name the asset as you wish.
 
-![image](https://github.com/WhistleWiz/dv-custom-cargo/assets/9304724/931e2841-153e-4fa8-8b5b-967b4bf02302)
+<details>
+<summary>A fully set up cargo example</summary>
 
-*An example cargo*
+![example](https://github.com/WhistleWiz/dv-custom-cargo/assets/9304724/a8094ebb-b69a-48b3-88c5-3304dae39097)
+</details>
 
 > [!NOTE]
 > You can hover a field with your mouse to show a tooltip with what it does.
@@ -78,7 +80,7 @@ CCL support for custom cargo is coming in its next update. It can be setup like 
 In the same folder as your cargo asset, you can include a file named `icon.png`. This will automatically be assigned to the cargo and is the icon that shows up in the job papers when it is loaded onto a wagon.
 
 > [!NOTE]
-> If there're no models for a car type, no icon will show up when the car is loaded.
+> If there are no models for a car type, no icon will show up when that car type is loaded.
 
 This is a template icon. Make sure you keep the image's size, or it will be stretched. Avoid exceeding the horizontal bounds to keep cargo within car limits, but vertically you can go outside the boundaries.
 
@@ -110,10 +112,12 @@ Once you have finished your cargo, just click the `Export` button. It will autom
 
 ### Can I make a pack with multiple cargos?
 
-Yes! Unfortunately the process is not yet automated, but you can include multiple cargos inside a single mod.
+Yes! Use `Create > DVCustomCargo > Custom Cargo Pack`, fill in the fields and add the cargos you have created to it. You do not need to worry about filling the mod info part of the cargo itself in this case, as it will use the info of the pack instead.
 
-![image](https://github.com/WhistleWiz/dv-custom-cargo/assets/9304724/0d9091f1-8dec-4e87-8af9-3170ef7b494e)
+Each cargo is validated before export, and the same rules from above apply.
 
-The mod's folder should have the `Info.json` file for the mod, and a folder for each cargo included. The cargo folders do not need the `Info.json`, and you can safely delete it.
+<details>
+<summary>A cargo pack example</summary>
 
-You also do not need to define the cargo groups on every cargo, just once.
+![example](https://github.com/WhistleWiz/dv-custom-cargo/assets/9304724/434bb0d6-03b2-4c31-8d71-da9a5c3137de)
+</details>
