@@ -67,9 +67,12 @@ Custom cargo supports translations in 2 ways:
 
 ## Assigning models
 
-When loading custom cargo onto vanilla wagons, it's possible to use custom models. You can create a model set asset manually using `Create > DVCustomCargo > Model Collection` or use the button at the bottom of the cargo inspector to automatically create and assing it. Pick a car type before clicking the button, of course. Colliders for the cargo work the same way as colliders in CCL, you can check the [wiki article on that mod](https://github.com/derail-valley-modding/custom-car-loader/wiki/Colliders) for more information.
+When loading custom cargo onto vanilla wagons, it's possible to use custom models. You can create a model set asset manually using `Create > DVCustomCargo > Model Collection` or use the button at the bottom of the cargo inspector to automatically create and assing it. Pick a car type before clicking the button, of course. Colliders for the cargo work the same way as colliders in CCL, you can check the [wiki article on that mod](https://github.com/derail-valley-modding/custom-car-loader/wiki/Colliders) for more information (bogie collider is not required, of course).
 
 When cargo is loaded, a random model will be picked from the list.
+
+> [!TIP]
+> You can use some vanilla cargo prefabs if you don't want to create a new model. For that, assign an empty prefab to the model set, with a `UseCargoPrefab` script attached to the root. [More info can be found on this page](https://github.com/WhistleWiz/dv-custom-cargo/wiki/Vanilla-Prefabs).
 
 ### What about models for CCL wagons?
 
@@ -77,7 +80,7 @@ CCL support for custom cargo is coming in its next update. It can be setup like 
 
 ## Icons
 
-In the same folder as your cargo asset, you can include a file named `icon.png`. This will automatically be assigned to the cargo and is the icon that shows up in the job papers when it is loaded onto a wagon.
+You can assign an icon for the cargo in 2 ways: assign in directly to your cargo asset, or include a file named `icon.png` in the same folder as your cargo asset. This will automatically be assigned to the cargo and is the icon that shows up in the job papers when it is loaded onto a wagon.
 
 > [!NOTE]
 > If there are no models for a car type, no icon will show up when that car type is loaded.
