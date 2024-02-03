@@ -1,4 +1,4 @@
-To create cargo, you can create a json file manually, use the console application for minimal functionality, or use the Unity Editor package (required to pack models).
+To create cargo, you can create a json file manually, or use the Unity Editor package (required to pack models). You can find this package in the releases page.
 
 # Using the Unity package
 
