@@ -77,6 +77,9 @@ When cargo is loaded, a random model will be picked from the list.
 > [!TIP]
 > You can use some vanilla cargo prefabs if you don't want to create a new model. For that, assign an empty prefab to the model set, with a `UseCargoPrefab` script attached to the root. [More info can be found on this page](https://github.com/WhistleWiz/dv-custom-cargo/wiki/Vanilla-Prefabs).
 
+> [!TIP]
+> You can add the `DummyCarModelDrawer` component to any object to help line up your models. It can also check for collisions with colliders in your cargo. Results may not be accurate with mesh colliders.
+
 ### What about models for CCL wagons?
 
 CCL support for custom cargo is coming in its next update. It can be setup like any other cargo directly on the car,  models here are only for vanilla wagons.
