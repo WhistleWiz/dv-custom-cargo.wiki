@@ -47,6 +47,9 @@ Source and destination stations use the IDs, not the full names. You can also us
 * FRC
 </details>
 
+> [!WARNING]
+> Do not use the same station in both the source and output, or you may get freight hauls within the same station.
+
 ### Cargo groups
 
 Cargo groups are groups of cargo that can be loaded together. The editor will enforce a group for a cargo to have itself.
