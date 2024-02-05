@@ -59,6 +59,9 @@ You do not need multiple groups for multiple combinations, a group with cargos A
 > [!TIP]
 > You can use the identifiers of other custom cargo mods or vanilla cargo in the groups. If those cargos aren't available (for example, you don't have one of the mods), the group will ignore the missing cargo.
 
+> [!WARNING]
+> Cargo in the same group needs to have the same source and destination stations.
+
 ### Translations
 
 Custom cargo supports translations in 2 ways:
