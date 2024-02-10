@@ -83,6 +83,9 @@ When cargo is loaded, a random model will be picked from the list.
 > [!TIP]
 > You can add the `DummyCarModelDrawer` component to any object to help line up your models. It can also check for collisions with colliders in your cargo. Results may not be accurate with mesh colliders.
 
+> [!IMPORTANT]
+> When including your own models, [don't forget to set up the project for VR](https://github.com/derail-valley-modding/custom-car-loader/wiki/VR-Support).
+
 ### What about models for CCL wagons?
 
 CCL support for custom cargo is coming in its next update. It can be setup like any other cargo directly on the car,  models here are only for vanilla wagons.
