@@ -4,6 +4,10 @@ To create cargo, you can create a json file manually, or use the Unity Editor pa
 
 Import the package into a project and it will automatically be setup for cargo creation. You do not need to use an empty project, and it is recommended to use the same project where [Custom Car Loader](https://github.com/derail-valley-modding/custom-car-loader) (CCL) is installed, if you used it before. Future functionality of CCL will be available in custom cargo too, which requires both mod packages in the same project.
 
+After importing, open the `Project Settings`, then the `Player` tab. In the `Other Settings` dropdown, change the color space to `Linear`. Afterward, go to the `XR Settings` dropdown and set `Virtual Reality Enabled` to true, and `Stereo Rendering Mode` to `Single Pass`.
+
+This will ensure your models will display correctly for both desktop and VR players, and fix odd colour space issues.
+
 ## Creating cargo
 
 Create a folder with the name of your cargo. Inside it, you can right click the Project view, and on the menu choose `Create > DVCustomCargo > Custom Cargo`. Name the asset as you wish.
