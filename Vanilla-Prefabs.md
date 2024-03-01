@@ -6,7 +6,13 @@ To do so, create a new empty object by right clicking the Hierarchy window, and 
 
 ![image](https://github.com/WhistleWiz/dv-custom-cargo/assets/9304724/1f41dc30-6266-40a6-adf9-36d14503557f)
 
-The prefab will be COMPLETELY replaced.
+These prefabs keep all functionality their base versions had, if such properties are enabled in the cargo's properties.
+
+> [!IMPORTANT]
+> The component must be added to the root of the prefab to work.
+
+> [!WARNING]
+> The prefab will be COMPLETELY replaced.
 
 ## Available Prefabs
 
@@ -16,7 +22,7 @@ All shipping containers are available.
 
 ### Hazmat containers
 
-All hazmat containers are available. These prefabs will explode if the cargo reaches 100% damage, but won't leak any substances.
+All hazmat containers are available.
 
 ### Military containers
 
