@@ -51,6 +51,11 @@ Source and destination stations use the IDs, not the full names. You can also us
 * FRC
 </details>
 
+From here, you can further specify and yard or a loading track, by writing the full identifier:
+* OWN - any machine in Oil Well North.
+* FM-A - any machine in the A yard of Farm.
+* HB-D7L - the machine for track D7L at Harbour.
+
 > [!WARNING]
 > Do not use the same station in both the source and output, or you may get freight hauls within the same station.
 
@@ -62,9 +67,6 @@ You do not need multiple groups for multiple combinations, a group with cargos A
 
 > [!TIP]
 > You can use the identifiers of other custom cargo mods or vanilla cargo in the groups. If those cargos aren't available (for example, you don't have one of the mods), the group will ignore the missing cargo.
-
-> [!WARNING]
-> Cargo in the same group needs to have the same source and destination stations.
 
 ### Translations
 
