@@ -16,6 +16,11 @@ To add leaks to a cargo model (instead of to the car itself like tankers), add a
 
 Vanilla tanker cars, and some vanilla cargos available with this mod (ISO Tanks, some military containers) already include these transforms and will automatically work.
 
+> [!IMPORTANT]
+> The leaks parent object **MUST** be at the origin!
+>
+> ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/7b3815fd-9c38-4e0b-afff-6a346e584ad1)
+
 # Reactions
 
 Reactions control how cargo interacts with hazmat effects like fires and other cargo leaks.
