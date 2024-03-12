@@ -24,3 +24,13 @@ Vanilla tanker cars, and some vanilla cargos available with this mod (ISO Tanks,
 # Reactions
 
 Reactions control how cargo interacts with hazmat effects like fires and other cargo leaks.
+
+# Licenses
+
+Depending on what properties you added to the cargo, the inspector provides a button that will assign the highest necessary license for you.
+
+Otherwise, the official stance on which cargo needs which license is the following:
+
+* Hazmat 1 allows flammable, asphyxiating and oxidizing cargo
+* Hazmat 2 allows explosive, corrosive and toxic cargo
+* Hazmat 3 allows radioactive and biohazardous cargo
