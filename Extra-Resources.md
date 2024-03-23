@@ -1,3 +1,9 @@
+# Links
+
+* [Material densities](https://www.simetric.co.uk/si_materials.htm)
+
+# Known cargo
+
 You can find a table with custom cargo here in the [Derail Valley Wiki](https://derailvalley.wiki.gg/wiki/Modded_cargo) ([old wiki](https://derailvalley.fandom.com/wiki/Modded_cargo)).
 
 <details>
