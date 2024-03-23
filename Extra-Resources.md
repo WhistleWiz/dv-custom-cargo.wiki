@@ -1,5 +1,6 @@
 # Links
 
+* [Vanilla cargo information](https://derailvalley.wiki.gg/wiki/Cargo)
 * [Material densities](https://www.simetric.co.uk/si_materials.htm)
 
 # Known cargo
