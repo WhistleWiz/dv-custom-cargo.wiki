@@ -4,6 +4,7 @@ The vanilla IDs are:
 * FreightHaul
 * Shunting
 * LogisticalHaul
+* Fragile
 * Hazmat1
 * Hazmat2
 * Hazmat3
@@ -12,3 +13,6 @@ The vanilla IDs are:
 * Military3
 * TrainLength1
 * TrainLength2
+
+> [!IMPORTANT]
+> You cannot use general licenses, only job licenses.
