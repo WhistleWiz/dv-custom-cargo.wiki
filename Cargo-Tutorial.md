@@ -31,24 +31,28 @@ Source and destination stations use the IDs, not the full names. You can also us
 <details>
 <summary>Vanilla station IDs</summary>
 
-* OWC
-* FRS
-* MFMB
-* CSW
-* IME
-* MF
+* CME
+* CMS
+* CP
+* CS
+* CW
 * FF
-* HMB
-* HB
-* MB
-* CM
-* GF
 * FM
+* FRC
+* FRS
+* GF
+* HB
+  * HMB
+* IME
+* IMW
+* MB
+* MF
+  * MFMB
+* OR
+* OWC
+* OWN
 * SM
 * SW
-* IMW
-* OWN
-* FRC
 </details>
 
 From here, you can further specify and yard or a loading track, by writing the full identifier:
