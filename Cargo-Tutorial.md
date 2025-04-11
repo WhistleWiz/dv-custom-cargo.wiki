@@ -8,6 +8,9 @@ After importing, open the `Project Settings`, then the `Player` tab. In the `Oth
 
 This will ensure your models will display correctly for both desktop and VR players, and fix odd colour space issues.
 
+> [!IMPORTANT]
+> Make sure your Unity version is 2019.4.40!
+
 ## Creating cargo
 
 Create a folder with the name of your cargo. Inside it, you can right click the Project view, and on the menu choose `Create > DVCustomCargo > Custom Cargo`. Name the asset as you wish.
