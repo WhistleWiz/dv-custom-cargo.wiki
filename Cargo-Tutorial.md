@@ -2,7 +2,11 @@ To create cargo, you can create a json file manually, or use the Unity Editor pa
 
 # Using the Unity package
 
-Import the package into a project and it will automatically be setup for cargo creation. You do not need to use an empty project, and it is recommended to use the same project where [Custom Car Loader](https://github.com/derail-valley-modding/custom-car-loader) (CCL) is installed, if you used it before. Future functionality of CCL will be available in custom cargo too, which requires both mod packages in the same project.
+Import the package into a project and it will automatically be setup for cargo creation. You do not need to use an empty project, and it is recommended to use the same project where [Custom Car Loader](https://github.com/derail-valley-modding/custom-car-loader) (CCL) is installed, if you used it before. Some functionality of CCL is available in custom cargo too, which requires both mod packages in the same project.
+
+If you do not have it yet, also add [Language Helper](https://github.com/derail-valley-modding/language-helper) to your project. You can just copy the `DVLangHelper.Data.dll` from your mod folder too.
+
+Similary, if you do not have it yet, also install [Newtonsoft.Json](https://docs.unity3d.com/2019.4/Documentation/Manual/com.unity.nuget.newtonsoft-json.html) through Unity's package manager.
 
 After importing, open the `Project Settings`, then the `Player` tab. In the `Other Settings` dropdown, change the color space to `Linear`. Afterward, go to the `XR Settings` dropdown and set `Virtual Reality Enabled` to true, and `Stereo Rendering Mode` to `Single Pass`.
 
